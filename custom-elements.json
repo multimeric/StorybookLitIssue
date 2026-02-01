@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0.0",
+  "readme": "",
+  "modules": [
+    {
+      "kind": "javascript-module",
+      "path": "src/my-element.ts",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "Displays content",
+          "name": "MyElement",
+          "members": [
+            {
+              "kind": "field",
+              "name": "contents",
+              "type": {
+                "text": "string"
+              },
+              "default": "\"\"",
+              "description": "String to display",
+              "attribute": "contents"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "contents",
+              "type": {
+                "text": "string"
+              },
+              "default": "\"\"",
+              "description": "String to display",
+              "fieldName": "contents"
+            }
+          ],
+          "superclass": {
+            "name": "LitElement",
+            "package": "lit"
+          },
+          "tagName": "my-element",
+          "customElement": true
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "MyElement",
+          "declaration": {
+            "name": "MyElement",
+            "module": "src/my-element.ts"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "my-element",
+          "declaration": {
+            "name": "MyElement",
+            "module": "src/my-element.ts"
+          }
+        }
+      ]
+    }
+  ]
+}
